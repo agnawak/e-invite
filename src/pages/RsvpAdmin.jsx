@@ -31,11 +31,11 @@ export default function RsvpAdmin({ onBack }) {
   }, [])
 
   const totalPax = rsvps
-    .filter((r) => String(r.attendance).toLowerCase() === 'yes')
+    .filter((r) => String(r.attendance).toLowerCase() === 'ya')
     .reduce((s, r) => s + (Number(r.pax) || 0), 0)
 
   const counts = rsvps.reduce((acc, r) => {
-    const key = String(r.attendance).toLowerCase() === 'yes' ? 'yes' : 'no'
+    const key = String(r.attendance).toLowerCase() === 'ya' ? 'ya' : 'no'
     acc[key] = (acc[key] || 0) + 1
     return acc
   }, {})
