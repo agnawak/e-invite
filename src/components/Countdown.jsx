@@ -26,7 +26,7 @@ export default function Countdown({ targetDate }) {
   }, [targetDate])
 
   if (expired) {
-    return <div className="countdown expired">Event day has arrived 🎉</div>
+    return <div className="countdown expired">Event day has arrived</div>
   }
     return (
       <div className="countdown" aria-live="polite">

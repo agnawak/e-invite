@@ -4,18 +4,18 @@
   font-weight: 400;
 
   color-scheme: light dark;
-  color: #ffffff;
-  background-color: #d7d7d7;
+  color: #f7f8f3;
+  background-color: #425870;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --accent:#b36b6b;
+  --accent:#425870;
   --muted:#000000;
-  --bg:#ffffff;
-  --card-bg: #f7e0e0;
+  --bg: linear-gradient(to right, #cccccc, #f6f6f6);
+  --card-bg: #ffffff;
 }
 
 .great-vibes-regular {
@@ -52,7 +52,8 @@ body {
   display:flex;
   align-items:center;
   justify-content:center;
-  background-color: var(--bg);
+  background: var(--bg);
+  background-attachment: fixed;
 }
 
 h1 {
@@ -71,7 +72,7 @@ h1 {
 
 .bubble {
   position: absolute;
-  background: #fcecec;
+  background: #ffffff;
   border-radius: 50%;
   transform-origin: center center;
   transform: translate(0, 0) scaleX(1) scaleY(1);

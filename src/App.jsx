@@ -111,7 +111,7 @@ export default function App() {
             <div className={`splashfade ${splashFading ? 'fade-out' : ''}`}>
               <img src={crownOpen} alt="crownOpen" className='bismillah crownOpen' />
               <p className="date playfair-display">Walimatul Urus</p>
-              <h1 className="names great-vibes-regular">Nabil <br /> &amp; <br /> Elisa</h1>
+              <h1 className="names great-vibes-regular">Rahman <br /> &amp; <br /> Wife</h1>
               <button className="enter-btn" onClick={enterSite} aria-label="Enter site and enable music">BUKA</button>
               {rsvpPage && <button className="btn-primary" onClick={() => navigate('/rsvp')}>Halaman Utama</button>}
               <img src={crownClose} alt="crownClose" className='bismillah crownOpen' />
@@ -124,10 +124,10 @@ export default function App() {
           <div className={`site-main ${mainVisible ? 'visible' : ''}`}>
             <img src={crownOpen} alt="crownOpen" className='bismillah crownOpen' />
             <p className="date playfair-display">Walimatul Urus</p>
-            <h1 className="names great-vibes-regular">Nabil <br /> &amp; <br /> Elisa</h1>
+            <h1 className="names great-vibes-regular">Rahman <br /> &amp; <br /> Wife</h1>
             <div>
-              <p className="date playfair-display">The Gabion Garden Hall</p>
-              <p className="date playfair-display">15.02.2026</p>
+              <p className="date playfair-display">Dewan Wisma Al-Ansar</p>
+              <p className="date playfair-display">23.01.2027</p>
             </div>
             <img src={crownClose} alt="crownClose" className='bismillah crownOpen' />
           </div>
@@ -137,22 +137,22 @@ export default function App() {
           <div className="hero invite-root">
             <img src={crownOpen} alt="crownOpen" className='bismillah crownOpen' />
             <p className="date playfair-display">Dengan lafaz Bismillah</p>
-            <h1 className="parents great-vibes-regular">Bokhari Bin Hassan<br /> &amp; <br />Hanorliza Binti Hassan Basri</h1>
+            <h1 className="parents great-vibes-regular">AYAH<br /> &amp; <br />IBU</h1>
             <p className="date playfair-display">menjemput</p>
             <p className="date playfair-display">Dato' | Datin | Tuan | Puan | Encik | Cik</p>
             <p className="date playfair-display">hadir ke majlis perkahwinan anak kami</p>
-            <h1 className="children great-vibes-regular">Nabil Hakim<br /> &amp; <br /> Elisa Jasmin</h1>
+            <h1 className="children great-vibes-regular">Abdur Rahman <br /> &amp; <br /> Nur An Nisa</h1>
             <p className="subtitle playfair-display">Tarikh</p>
-            <p className="date playfair-display">Ahad 15.02.2026</p>
+            <p className="date playfair-display">Sabtu 23.01.2027</p>
             <p className="subtitle playfair-display">Masa</p>
-            <p className="date playfair-display">11:30AM - 4:00PM</p>
+            <p className="date playfair-display">TBA</p>
             <p className="subtitle playfair-display">Tempat</p>
-            <p className="date playfair-display">The Gabion Garden Hall</p>
+            <p className="date playfair-display">Dewan Wisma Al-Ansar Masjid Al Muhajirin Seberang Jaya</p>
             <p className="subtitle playfair-display">Kod Pakaian</p>
             <p className="date playfair-display">Formal & Berkasut</p>
             <img src={crownClose} alt="crownClose" className='bismillah crownOpen' />
             <button className="rsvp" onClick={() => setShowRsvp(true)}>RSVP</button>
-            <p className='subtitle note'>- Sila isi RSVP sebelum 20/01/26 -</p>
+            <p className='subtitle note'>- Sila isi RSVP sebelum TBA/01/27 -</p>
           </div>
         </div>
 
@@ -176,7 +176,7 @@ export default function App() {
             <div className="card">
               <h2>Pengiraan Detik</h2>
               {/* Target: 15 February 2026 (local time). Modify as needed. */}
-              <Countdown targetDate={new Date(2026, 1, 15, 0, 0, 0)} />
+              <Countdown targetDate={new Date(2027, 1, 23, 0, 0, 0)} />
             </div>
           </div>
           <div ref={ref4} className={`fade ${visible4 ? "show" : ""}`}>
@@ -194,7 +194,7 @@ export default function App() {
         {/* Bottom navigation */}
         <nav className="bottom-nav" aria-label="Main navigation">
           <button className="nav-btn" onClick={() => window.open("https://share.google/bhZGxmEoPLZ8xG6JJ", "_blank")}>
-            <img style={{color:"white"}} src={location} alt="" />
+            <img src={location} alt="" />
           </button>
           <button className="nav-btn" onClick={() => toggleAudio()} aria-pressed={!audioMuted}>
             {audioMuted ? <img src={musicOff} alt="" /> : <img src={musicOn} alt="" />}
