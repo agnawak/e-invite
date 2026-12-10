@@ -111,7 +111,7 @@ export default function App() {
             <div className={`splashfade ${splashFading ? 'fade-out' : ''}`}>
               <img src={crownOpen} alt="crownOpen" className='bismillah crownOpen' />
               <p className="date playfair-display">Walimatul Urus</p>
-              <h1 className="names great-vibes-regular">Rahman <br /> &amp; <br /> Wife</h1>
+              <h1 className="names great-vibes-regular">Abdur Rahman <br /> &amp; <br /> An Nisa</h1>
               <button className="enter-btn" onClick={enterSite} aria-label="Enter site and enable music">BUKA</button>
               {rsvpPage && <button className="btn-primary" onClick={() => navigate('/rsvp')}>Halaman Utama</button>}
               <img src={crownClose} alt="crownClose" className='bismillah crownOpen' />
@@ -124,7 +124,7 @@ export default function App() {
           <div className={`site-main ${mainVisible ? 'visible' : ''}`}>
             <img src={crownOpen} alt="crownOpen" className='bismillah crownOpen' />
             <p className="date playfair-display">Walimatul Urus</p>
-            <h1 className="names great-vibes-regular">Rahman <br /> &amp; <br /> Wife</h1>
+            <h1 className="names great-vibes-regular">Abdur Rahman <br /> &amp; <br /> An Nisa</h1>
             <div>
               <p className="date playfair-display">Dewan Wisma Al-Ansar</p>
               <p className="date playfair-display">23.01.2027</p>
@@ -137,7 +137,7 @@ export default function App() {
           <div className="hero invite-root">
             <img src={crownOpen} alt="crownOpen" className='bismillah crownOpen' />
             <p className="date playfair-display">Dengan lafaz Bismillah</p>
-            <h1 className="parents great-vibes-regular">AYAH<br /> &amp; <br />IBU</h1>
+            <h1 className="parents great-vibes-regular">Azmi Bin Ibrahim<br /> &amp; <br />Elvy Yanti Binti Abdul Hamid</h1>
             <p className="date playfair-display">menjemput</p>
             <p className="date playfair-display">Dato' | Datin | Tuan | Puan | Encik | Cik</p>
             <p className="date playfair-display">hadir ke majlis perkahwinan anak kami</p>
@@ -145,14 +145,14 @@ export default function App() {
             <p className="subtitle playfair-display">Tarikh</p>
             <p className="date playfair-display">Sabtu 23.01.2027</p>
             <p className="subtitle playfair-display">Masa</p>
-            <p className="date playfair-display">TBA</p>
+            <p className="date playfair-display">11am - 4pm</p>
             <p className="subtitle playfair-display">Tempat</p>
             <p className="date playfair-display">Dewan Wisma Al-Ansar Masjid Al Muhajirin Seberang Jaya</p>
             <p className="subtitle playfair-display">Kod Pakaian</p>
             <p className="date playfair-display">Formal & Berkasut</p>
             <img src={crownClose} alt="crownClose" className='bismillah crownOpen' />
             <button className="rsvp" onClick={() => setShowRsvp(true)}>RSVP</button>
-            <p className='subtitle note'>- Sila isi RSVP sebelum TBA/01/27 -</p>
+            <p className='subtitle note'>- Sila isi RSVP sebelum 07/01/27 -</p>
           </div>
         </div>
 
@@ -162,9 +162,9 @@ export default function App() {
             <h1 className="parents great-vibes-regular atur">Atur Cara Majlis</h1>
             <img src={crownOpen} alt="crownOpen" className='bismillah crownOpen' />
             <p className="subtitle playfair-display">Kehadiran Tetamu</p>
-            <p className="date playfair-display">11:30 Pagi</p>
+            <p className="date playfair-display">11:00 Pagi</p>
             <p className="subtitle playfair-display">Ketibaan Pengantin</p>
-            <p className="date playfair-display">12:45 Tengah Hari</p>
+            <p className="date playfair-display">12:30 Sesi Bergambar</p>
             <p className="subtitle playfair-display">Majlis Berakhir</p>
             <p className="date playfair-display">4:00 Petang</p>
             <img src={crownClose} alt="crownClose" className='bismillah crownOpen' />
