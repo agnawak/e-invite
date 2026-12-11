@@ -8,9 +8,11 @@ export default function Rsvp({ onClose }) {
   const [attendance, setAttending] = useState('Ya')
   const [pax, setPax] = useState('')
   const [text, setText] = useState('')
+  const [isSubmitting, setIsSubmitting] = useState(false)
 
   async function submitRsvp(e) {
     e.preventDefault()
+    if (isSubmitting) return
 
     // basic validation
     if (!name.trim()) {
@@ -24,6 +26,7 @@ export default function Rsvp({ onClose }) {
     }
 
     setError('')
+    setIsSubmitting(true)
 
     try {
       const payload = { name: name.trim() || 'Tetamu', pax: Number(pax), attendance }
@@ -49,6 +52,8 @@ export default function Rsvp({ onClose }) {
     } catch (err) {
       console.error(err)
       setError('Failed to send RSVP — try again')
+    } finally {
+      setIsSubmitting(false)
     }
   }
 
@@ -75,18 +80,14 @@ export default function Rsvp({ onClose }) {
                   <input value={name} onChange={(e) => setName(e.target.value)} required />
                 </label>
                 <label>
-                  Akan Hadir?
-                  <select value={attendance} onChange={(e) => setAttending(e.target.value)}>
-                    <option value="Ya">Ya</option>
-                    <option value="Tidak">Tidak</option>
-                  </select>
-                </label>
-                <label>
                   Jumlah Kehadiran
                   <input value={pax} type='number' onChange={(e) => setPax(parseInt(e.target.value, 10))} required />
                 </label>
                 <div className="actions">
-                  <button type="submit" className="btn-primary">Hantar RSVP</button>
+                  <button type="submit" className="btn-primary" disabled={isSubmitting} aria-busy={isSubmitting}>
+                    {isSubmitting && <span className="loading-spinner" aria-hidden="true" />}
+                    {isSubmitting ? 'Menghantar...' : 'Hantar RSVP'}
+                  </button>
                 </div>
               </form>
             ) : (

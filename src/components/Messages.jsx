@@ -8,6 +8,7 @@ export default function Messages() {
   const [error, setError] = useState('')
   const [showForm, setShowForm] = useState(false)
   const [sent, setSent] = useState(false)
+  const [isSubmitting, setIsSubmitting] = useState(false)
   const listRef = useRef(null)
   const formRef = useRef(null)
 
@@ -51,35 +52,45 @@ export default function Messages() {
 
   async function submit(e) {
     e.preventDefault()
+    if (isSubmitting) return
+
     if (!text.trim()) {
       setError('Please enter a message')
       return
     }
     setError('')
+    setIsSubmitting(true)
 
-    const payload = { name: name.trim() || 'Guest', wish: text.trim() }
-    const { data, error } = await supabase.from('Nabil_Messages').insert(payload).select().single()
+    try {
+      const payload = { name: name.trim() || 'Guest', wish: text.trim() }
+      const { data, error } = await supabase.from('Nabil_Messages').insert(payload).select().single()
 
-    if (error) {
-      console.error('Insert failed:', error)
+      if (error) {
+        console.error('Insert failed:', error)
+        setError('Failed to send message — try again')
+        return
+      }
+
+      // Append the new message to local state for immediate feedback
+      setMessages((s) => [...s, { id: data.id, name: data.name, text: data.wish, createdAt: data.created_at }])
+      setText('')
+      setName('')
+      setSent(true)
+
+      // scroll to bottom
+      if (listRef.current) listRef.current.scrollTop = listRef.current.scrollHeight
+
+      // automatically close the form after a short delay
+      window.setTimeout(() => {
+        setShowForm(false)
+        setSent(false)
+      }, 1000)
+    } catch (err) {
+      console.error('Insert failed:', err)
       setError('Failed to send message — try again')
-      return
+    } finally {
+      setIsSubmitting(false)
     }
-
-    // Append the new message to local state for immediate feedback
-    setMessages((s) => [...s, { id: data.id, name: data.name, text: data.wish, createdAt: data.created_at }])
-    setText('')
-    setName('')
-    setSent(true)
-
-    // scroll to bottom
-    if (listRef.current) listRef.current.scrollTop = listRef.current.scrollHeight
-
-    // automatically close the form after a short delay
-    window.setTimeout(() => {
-      setShowForm(false)
-      setSent(false)
-    }, 1000)
   }
 
   useEffect(() => {
@@ -129,7 +140,10 @@ export default function Messages() {
                 </label>
                 {error && <div className="small error" role="alert">{error}</div>}
                 <div className="actions">
-                  <button type="submit" className="btn-primary">Tinggalkan Ucapan</button>
+                  <button type="submit" className="btn-primary" disabled={isSubmitting} aria-busy={isSubmitting}>
+                    {isSubmitting && <span className="loading-spinner" aria-hidden="true" />}
+                    {isSubmitting ? 'Menghantar...' : 'Tinggalkan Ucapan'}
+                  </button>
                 </div>
               </form>
             ) : (

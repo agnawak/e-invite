@@ -207,6 +207,24 @@
   border-radius:6px;
   cursor:pointer;
 }
+.btn-primary:disabled{
+  cursor:wait;
+  opacity:.75;
+}
+.loading-spinner{
+  display:inline-block;
+  width:.85em;
+  height:.85em;
+  margin-right:.45em;
+  vertical-align:-.1em;
+  border:2px solid rgba(255,255,255,.45);
+  border-top-color:#fff;
+  border-radius:50%;
+  animation:loading-spin .7s linear infinite;
+}
+@keyframes loading-spin{
+  to{transform:rotate(360deg)}
+}
 .thanks{padding:.75rem}
 
 .note{

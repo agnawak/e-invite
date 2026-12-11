@@ -19,11 +19,13 @@
 }
 
 .great-vibes-regular {
-  font-family: "Great Vibes", cursive!important;
+  /*font-family: "Great Vibes", cursive!important;*/
+  /*font-family: Didot, serif;*/
+  font-family: "Playfair Display", serif!important;
   /*font-family: "Comic Sans MS", "Comic sans", cursive;*/
-  font-weight: 400;
+  font-weight: 100;
   font-style: normal!important;
-  font-size: 5.5em;
+  font-size: 1.5rem;
 }
 
 .playfair-display {
