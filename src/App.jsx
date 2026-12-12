@@ -178,8 +178,8 @@ export default function App() {
             <img src={crownOpen} alt="crownOpen" className='bismillah crownOpen' />
             <p className="subtitle playfair-display">Kehadiran Tetamu</p>
             <p className="date playfair-display">11:00 Pagi</p>
-            <p className="subtitle playfair-display">Ketibaan Pengantin</p>
-            <p className="date playfair-display">12:30 Sesi Bergambar</p>
+            <p className="subtitle playfair-display">Sesi Makan/Bergambar</p>
+            <p className="date playfair-display">12:30 Tengah Hari</p>
             <p className="subtitle playfair-display">Majlis Berakhir</p>
             <p className="date playfair-display">4:00 Petang</p>
             <img src={crownClose} alt="crownClose" className='bismillah crownOpen' />
@@ -191,7 +191,7 @@ export default function App() {
             <div className="card">
               <h2>Pengiraan Detik</h2>
               {/* Target: 15 February 2026 (local time). Modify as needed. */}
-              <Countdown targetDate={new Date(2027, 1, 23, 0, 0, 0)} />
+              <Countdown targetDate={new Date(2027, 0, 23, 0, 0, 0)} />
             </div>
           </div>
           <div ref={ref4} className={`fade ${visible4 ? "show" : ""}`}>
