@@ -126,7 +126,7 @@ export default function App() {
             <div className={`splashfade ${splashFading ? 'fade-out' : ''}`}>
               <img src={crownOpen} alt="crownOpen" className='bismillah crownOpen' />
               <p className="date playfair-display">Walimatul Urus</p>
-              <h1 className="names great-vibes-regular">Aman <br /> &amp; <br /> Nisa</h1>
+              <h1 className="names great-vibes-regular">Abd Rahman <br /> &amp; <br /> An Nisa</h1>
               <button className="enter-btn" onClick={enterSite} aria-label="Enter site and enable music">BUKA</button>
               {rsvpPage && <button className="btn-primary" onClick={() => navigate('/rsvp')}>Halaman Utama</button>}
               <img src={crownClose} alt="crownClose" className='bismillah crownOpen' />
@@ -139,7 +139,7 @@ export default function App() {
           <div className={`site-main ${mainVisible ? 'visible' : ''}`}>
             <img src={crownOpen} alt="crownOpen" className='bismillah crownOpen' />
             <p className="date playfair-display">Walimatul Urus</p>
-            <h1 className="names great-vibes-regular">Aman <br /> &amp; <br /> Nisa</h1>
+            <h1 className="names great-vibes-regular">Abd Rahman <br /> &amp; <br /> An Nisa</h1>
             <div>
               <p className="date playfair-display">Dewan Wisma Al-Ansar</p>
               <p className="date playfair-display">23.01.2027</p>
