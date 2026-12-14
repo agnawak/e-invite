@@ -160,7 +160,7 @@ export default function App() {
             <p className="subtitle playfair-display">Tarikh</p>
             <p className="date playfair-display">Sabtu 23.01.2027</p>
             <p className="subtitle playfair-display">Masa</p>
-            <p className="date playfair-display">11am - 4pm</p>
+            <p className="date playfair-display">11:30am - 4:30pm</p>
             <p className="subtitle playfair-display">Tempat</p>
             <p className="date playfair-display">Dewan Wisma Al-Ansar Masjid Al Muhajirin Seberang Jaya</p>
             <p className="subtitle playfair-display">Kod Pakaian</p>
@@ -177,7 +177,7 @@ export default function App() {
             <h1 className="parents great-vibes-regular atur">Atur Cara Majlis</h1>
             <img src={crownOpen} alt="crownOpen" className='bismillah crownOpen' />
             <p className="subtitle playfair-display">Kehadiran Tetamu</p>
-            <p className="date playfair-display">11:00 Pagi</p>
+            <p className="date playfair-display">11:30 Pagi</p>
             <p className="subtitle playfair-display">Sesi Makan/Bergambar</p>
             <p className="date playfair-display">Sepanjang Majlis</p>
             <p className="subtitle playfair-display">Majlis Berakhir</p>
