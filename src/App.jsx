@@ -160,7 +160,7 @@ export default function App() {
             <p className="subtitle playfair-display">Tarikh</p>
             <p className="date playfair-display">Sabtu 23.01.2027</p>
             <p className="subtitle playfair-display">Masa</p>
-            <p className="date playfair-display">11:30am - 4:30pm</p>
+            <p className="date playfair-display">11:30am - 4:00pm</p>
             <p className="subtitle playfair-display">Tempat</p>
             <p className="date playfair-display">Dewan Wisma Al-Ansar Masjid Al Muhajirin Seberang Jaya</p>
             <p className="subtitle playfair-display">Kod Pakaian</p>
