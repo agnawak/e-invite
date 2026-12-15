@@ -164,7 +164,7 @@ export default function App() {
             <p className="subtitle playfair-display">Tempat</p>
             <p className="date playfair-display">Dewan Wisma Al-Ansar Masjid Al Muhajirin Seberang Jaya</p>
             <p className="subtitle playfair-display">Kod Pakaian</p>
-            <p className="date playfair-display">Formal & Berkasut</p>
+            <p className="date playfair-display">Berpakaian Sopan</p>
             <img src={crownClose} alt="crownClose" className='bismillah crownOpen' />
             <button className="rsvp" onClick={() => setShowRsvp(true)}>RSVP</button>
             <p className='subtitle note'>- Sila isi RSVP sebelum 07/01/27 -</p>
